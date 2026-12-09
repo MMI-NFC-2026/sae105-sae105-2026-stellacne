@@ -4,24 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Découvrez la Ferme du Grand Jardin, maraîchers bio partenaires de l’AMAP à Bavans.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;700&family=Newsreader:opsz,wght@6..72,600;6..72,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
     <title>La Ferme du Grand Jardin — Les Pieds dans la Terre</title>
 </head>
-<body>
+<body class="page-ferme">
     <a href="#contenu">Aller au contenu</a>
     <header>
-        <a href="index.html" aria-label="Les Pieds dans la Terre — accueil">
-            <span aria-hidden="true">P</span>
+        <a class="site-brand" href="index.html" aria-label="Les Pieds dans la Terre — accueil">
+            <img src="Icônes/icône_logo-soleil.svg" alt="" aria-hidden="true" width="20" height="20">
             <span>Les Pieds dans la Terre</span>
         </a>
-        <nav aria-label="Navigation principale">
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="producteurs.html">Les producteurs</a></li>
-                <li><a href="l-amap.html">L’AMAP</a></li>
-                <li><a href="contact.html">Contact et adhésion</a></li>
-                <li><a href="mentions-legales.html">Mentions légales</a></li>
-            </ul>
-        </nav>
+        <details class="site-navigation">
+            <summary aria-label="Menu de navigation"><span class="menu-icon" aria-hidden="true"></span></summary>
+            <nav aria-label="Navigation principale">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="producteurs.html">Les producteurs</a></li>
+                    <li><a href="l-amap.html">L’AMAP</a></li>
+                    <li><a href="contact.html">Contact et adhésion</a></li>
+                </ul>
+            </nav>
+        </details>
     </header>
 
     <main id="contenu">
@@ -38,11 +44,11 @@
 
         <figure>
             <img src="Images AVIF saé 105/image-1.avif" alt="Des légumes frais dans une caisse en bois." width="300" height="170">
-            <figcaption>Des légumes frais préparés pour la distribution.</figcaption>
+            <figcaption>Les salades de la ferme, en plein mois de janvier.</figcaption>
         </figure>
 
         <section aria-labelledby="titre-infos">
-            <h2 id="titre-infos">Infos pratiques</h2>
+            <h2 id="titre-infos" class="visually-hidden">Infos pratiques</h2>
             <dl>
                 <dt><img src="Icônes/icône_info.svg" alt="" aria-hidden="true" width="24" height="24"> Produits</dt><dd>Légumes de saison, une quarantaine de variétés</dd>
                 <dt><img src="Icônes/icône_lieu.svg" alt="" aria-hidden="true" width="24" height="24"> Distance</dt><dd>10 km de Seloncourt</dd>
@@ -50,7 +56,7 @@
                 <dt><img src="Icônes/icône_distinction.svg" alt="" aria-hidden="true" width="24" height="24"> Label</dt><dd>Agriculture biologique</dd>
                 <dt><img src="Icônes/icône_info.svg" alt="" aria-hidden="true" width="24" height="24"> Panier</dt><dd>18 € la semaine, 25 € le grand panier</dd>
             </dl>
-            <p><a href="contact.html">Demander un contrat</a></p>
+            <p><a class="button button--primary" href="contact.html">Demander un contrat</a></p>
         </section>
 
         <section aria-labelledby="titre-saisons">
@@ -86,8 +92,8 @@
                 <img src="Images AVIF saé 105/image-5.avif" alt="Des caisses de pommes récoltées dans un verger." width="300" height="170" loading="lazy">
                 <p>Fruits</p>
                 <h3>Le Verger des Côtes</h3>
-                <p>Hérimoncourt · 4 km</p>
-                <p>Agriculture biologique</p>
+                <p class="producer-card__location">Hérimoncourt · 4 km</p>
+                <p class="producer-card__label">Agriculture biologique</p>
             </a>
         </section>
     </main>

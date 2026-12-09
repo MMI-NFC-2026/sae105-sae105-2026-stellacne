@@ -4,24 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Mentions légales du site de l’AMAP Les Pieds dans la Terre.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;700&family=Newsreader:opsz,wght@6..72,600;6..72,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
     <title>Mentions légales — Les Pieds dans la Terre</title>
 </head>
-<body>
+<body class="page-mentions">
     <a href="#contenu">Aller au contenu</a>
     <header>
-        <a href="index.html" aria-label="Les Pieds dans la Terre — accueil">
-            <span aria-hidden="true">P</span>
+        <a class="site-brand" href="index.html" aria-label="Les Pieds dans la Terre — accueil">
+            <img src="Icônes/icône_logo-soleil.svg" alt="" aria-hidden="true" width="20" height="20">
             <span>Les Pieds dans la Terre</span>
         </a>
-        <nav aria-label="Navigation principale">
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="producteurs.html">Les producteurs</a></li>
-                <li><a href="l-amap.html">L’AMAP</a></li>
-                <li><a href="contact.html">Contact et adhésion</a></li>
-                <li><a href="mentions-legales.html" aria-current="page">Mentions légales</a></li>
-            </ul>
-        </nav>
+        <details class="site-navigation">
+            <summary aria-label="Menu de navigation"><span class="menu-icon" aria-hidden="true"></span></summary>
+            <nav aria-label="Navigation principale">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="producteurs.html">Les producteurs</a></li>
+                    <li><a href="l-amap.html">L’AMAP</a></li>
+                    <li><a href="contact.html">Contact et adhésion</a></li>
+                </ul>
+            </nav>
+        </details>
     </header>
 
     <main id="contenu">
@@ -51,7 +57,7 @@
         <section aria-labelledby="titre-credits">
             <h2 id="titre-credits">Crédits</h2>
             <p>Site réalisé par Stella CRENE, étudiante en BUT MMI, dans le cadre d’une SAÉ — client fictif.</p>
-            <p>Photographies : images fournies dans le cadre de la SAÉ. Polices : polices système. Icônes : Lucide (licence ISC).</p>
+            <p>Photographies : images fournies dans le cadre de la SAÉ. Polices : Libre Franklin et Newsreader (Google Fonts). Icônes : Lucide (licence ISC).</p>
         </section>
     </main>
 

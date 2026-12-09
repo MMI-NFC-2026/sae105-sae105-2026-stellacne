@@ -4,57 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;700&family=Newsreader:opsz,wght@6..72,600;6..72,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
     <title>Page introuvable — Les Pieds dans la Terre</title>
 </head>
-<body>
+<body class="page-404">
     <a href="#contenu">Aller au contenu</a>
 
     <header>
-        <a href="index.html" aria-label="Les Pieds dans la Terre — accueil">
-            <span aria-hidden="true">P</span>
+        <a class="site-brand" href="index.html" aria-label="Les Pieds dans la Terre — accueil">
+            <img src="Icônes/icône_logo-soleil.svg" alt="" aria-hidden="true" width="20" height="20">
             <span>Les Pieds dans la Terre</span>
         </a>
-        <nav aria-label="Navigation principale">
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="producteurs.html">Les producteurs</a></li>
-                <li><a href="l-amap.html">L’AMAP</a></li>
-                <li><a href="contact.html">Contact et adhésion</a></li>
-                <li><a href="mentions-legales.html">Mentions légales</a></li>
-            </ul>
-        </nav>
+        <details class="site-navigation">
+            <summary aria-label="Menu de navigation"><span class="menu-icon" aria-hidden="true"></span></summary>
+            <nav aria-label="Navigation principale">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="producteurs.html">Les producteurs</a></li>
+                    <li><a href="l-amap.html">L’AMAP</a></li>
+                    <li><a href="contact.html">Contact et adhésion</a></li>
+                </ul>
+            </nav>
+        </details>
     </header>
 
     <main id="contenu">
         <section aria-labelledby="titre-erreur">
-            <p>Erreur 404</p>
-            <h1 id="titre-erreur">Oups, cette page est introuvable.</h1>
-            <p>Le lien a peut-être changé ou la page n’existe plus. Pas de panique, vous pouvez retrouver nos producteurs ou revenir à l’accueil.</p>
-            <p><a href="index.html">Retour à l’accueil</a></p>
-            <p><a href="producteurs.html">Découvrir les producteurs</a></p>
+            <p class="error-code-inline" aria-hidden="true">404</p>
+            <h1 id="titre-erreur">Cette page est introuvable.</h1>
+            <p>Le lien a peut-être changé ou la page n’existe plus. Revenons sur le bon chemin.</p>
+
+            <form class="error-search" action="producteurs.html" method="get" role="search">
+                <label for="recherche">Rechercher sur le site</label>
+                <input id="recherche" name="q" type="search" placeholder="Saisissez un mot-clé…" autocomplete="off">
+                <button class="button button--primary" type="submit">Rechercher</button>
+            </form>
+
+            <p><a class="button button--primary" href="index.html">Retour à l’accueil</a></p>
+            <p><a class="button button--secondary" href="producteurs.html">Découvrir nos producteurs</a></p>
         </section>
     </main>
-
-    <footer>
-        <p><strong>Les Pieds dans la Terre</strong></p>
-        <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
-        <address>
-            <img src="Icônes/icône_lieu.svg" alt="" aria-hidden="true" width="24" height="24">
-            préau de l’école des Cerisiers,<br>
-            5 rue des Griottiers, 25230 Seloncourt
-        </address>
-        <p><img src="Icônes/icône_horloge.svg" alt="" aria-hidden="true" width="24" height="24"> Distribution chaque jeudi, 18 h – 19 h 30</p>
-        <p><img src="Icônes/icône_courriel.svg" alt="" aria-hidden="true" width="24" height="24"> Courriel : <a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a></p>
-        <p>Téléphone : <a href="tel:+33353010066">03 53 01 00 66</a></p>
-        <nav aria-label="Navigation de pied de page">
-            <ul>
-                <li><a href="producteurs.html">Les producteurs</a></li>
-                <li><a href="l-amap.html">L’AMAP</a></li>
-                <li><a href="contact.html">Contact et adhésion</a></li>
-                <li><a href="mentions-legales.html">Mentions légales</a></li>
-            </ul>
-        </nav>
-        <p>© 2027 Les Pieds dans la Terre — association loi 1901</p>
-    </footer>
+    <p class="page-footer-caption">AMAP · Seloncourt</p>
 </body>
 </html>

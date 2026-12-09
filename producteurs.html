@@ -4,24 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Découvrez les six producteurs locaux partenaires de l’AMAP Les Pieds dans la Terre à Seloncourt.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;700&family=Newsreader:opsz,wght@6..72,600;6..72,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="home.js" defer></script>
     <title>Nos producteurs — Les Pieds dans la Terre</title>
 </head>
-<body>
+<body class="page-producteurs">
     <a href="#contenu">Aller au contenu</a>
     <header>
-        <a href="index.html" aria-label="Les Pieds dans la Terre — accueil">
-            <span aria-hidden="true">P</span>
+        <a class="site-brand" href="index.html" aria-label="Les Pieds dans la Terre — accueil">
+            <img src="Icônes/icône_logo-soleil.svg" alt="" aria-hidden="true" width="20" height="20">
             <span>Les Pieds dans la Terre</span>
         </a>
-        <nav aria-label="Navigation principale">
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="producteurs.html" aria-current="page">Les producteurs</a></li>
-                <li><a href="l-amap.html">L’AMAP</a></li>
-                <li><a href="contact.html">Contact et adhésion</a></li>
-                <li><a href="mentions-legales.html">Mentions légales</a></li>
-            </ul>
-        </nav>
+        <details class="site-navigation">
+            <summary aria-label="Menu de navigation"><span class="menu-icon" aria-hidden="true"></span></summary>
+            <nav aria-label="Navigation principale">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="producteurs.html" aria-current="page">Les producteurs</a></li>
+                    <li><a href="l-amap.html">L’AMAP</a></li>
+                    <li><a href="contact.html">Contact et adhésion</a></li>
+                </ul>
+            </nav>
+        </details>
     </header>
 
     <main id="contenu">
@@ -54,64 +61,64 @@
                     <option value="nature-progres">Nature &amp; Progrès</option>
                     <option value="sans-label">Sans label</option>
                 </select>
-                <button type="submit">Filtrer</button>
+                <button class="button button--secondary" type="submit">Filtrer</button>
             </fieldset>
         </form>
 
         <p>6 producteurs partenaires</p>
         <ul>
-            <li>
+            <li data-product="legumes" data-label="bio">
                 <a href="ferme-du-grand-jardin.html">
-                    <img src="Images AVIF saé 105/image-1.avif" alt="Des légumes frais dans une caisse en bois." width="300" height="170" loading="lazy">
+                    <img src="medias/item-1-la-ferme-du-grand-jardin.jpg" alt="Des rangs de légumes sous une serre." width="300" height="170" loading="lazy">
                     <p>Légumes</p>
                     <h2>La Ferme du Grand Jardin</h2>
-                    <p>Bavans · 10 km</p>
-                    <p>Agriculture biologique</p>
+                    <p class="producer-card__location">Bavans · 10 km</p>
+                    <p class="producer-card__label">Agriculture biologique</p>
                 </a>
             </li>
-            <li>
+            <li data-product="fruits" data-label="bio">
                 <a href="verger-des-cotes.html">
-                    <img src="Images AVIF saé 105/image-5.avif" alt="Des caisses de pommes récoltées dans un verger." width="300" height="170" loading="lazy">
+                    <img src="medias/item-2-le-verger-des-cotes.jpg" alt="Des pommes sur une branche." width="300" height="170" loading="lazy">
                     <p>Fruits</p>
                     <h2>Le Verger des Côtes</h2>
-                    <p>Hérimoncourt · 4 km</p>
-                    <p>Agriculture biologique</p>
+                    <p class="producer-card__location">Hérimoncourt · 4 km</p>
+                    <p class="producer-card__label">Agriculture biologique</p>
                 </a>
             </li>
-            <li>
+            <li data-product="oeufs" data-label="sans-label">
                 <a href="contact.html">
-                    <img src="Images AVIF saé 105/image-6.avif" alt="Des poules en plein air dans un pré." width="300" height="170" loading="lazy">
+                    <img src="medias/item-3-les-poules-de-melanie.jpg" alt="Des poules dans un pré." width="300" height="170" loading="lazy">
                     <p>Œufs</p>
                     <h2>Les Poules de Mélanie</h2>
-                    <p>Abbévillers · 8 km</p>
-                    <p>Plein air, sans label</p>
+                    <p class="producer-card__location">Abbévillers · 8 km</p>
+                    <p class="producer-card__label">Plein air, sans label</p>
                 </a>
             </li>
-            <li>
+            <li data-product="pain" data-label="bio">
                 <a href="contact.html">
-                    <img src="Images AVIF saé 105/image.avif" alt="Des pains de campagne présentés sur un étal." width="300" height="200" loading="lazy">
+                    <img src="medias/item-4-le-fournil-de-joseph.jpg" alt="Des pains de campagne sur une planche." width="300" height="200" loading="lazy">
                     <p>Pain</p>
                     <h2>Le Fournil de Joseph</h2>
-                    <p>Seloncourt · 1 km</p>
-                    <p>Farines biologiques</p>
+                    <p class="producer-card__location">Seloncourt · 1 km</p>
+                    <p class="producer-card__label">Farines biologiques</p>
                 </a>
             </li>
-            <li>
+            <li data-product="fromage" data-label="sans-label">
                 <a href="contact.html">
                     <img src="medias/item-5-la-fromagerie-des-pres-hauts.jpg" alt="Des meules de fromage dans une cave." width="300" height="199" loading="lazy">
                     <p>Fromage</p>
                     <h2>La Fromagerie des Prés-Hauts</h2>
-                    <p>Blamont · 12 km</p>
-                    <p>Lait cru, sans label</p>
+                    <p class="producer-card__location">Blamont · 12 km</p>
+                    <p class="producer-card__label">Lait cru, sans label</p>
                 </a>
             </li>
-            <li>
+            <li data-product="miel" data-label="nature-progres">
                 <a href="contact.html">
                     <img src="medias/item-6-le-rucher-du-lomont.jpg" alt="Des pots de miel et un cadre de ruche." width="300" height="200" loading="lazy">
                     <p>Miel</p>
                     <h2>Le Rucher du Lomont</h2>
-                    <p>Pont-de-Roide · 15 km</p>
-                    <p>Nature &amp; Progrès</p>
+                    <p class="producer-card__location">Pont-de-Roide · 15 km</p>
+                    <p class="producer-card__label">Nature &amp; Progrès</p>
                 </a>
             </li>
         </ul>
