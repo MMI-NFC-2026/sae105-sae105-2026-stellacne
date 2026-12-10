@@ -1986,3 +1986,18 @@ body > footer > p:last-child {
         transition-duration: 0.01ms !important;
     }
 }
+
+body.page-amap main > .amap-video {
+    display: block;
+    min-height: 0;
+    padding: 0;
+    background: transparent;
+}
+
+body.page-amap main > .amap-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #000;
+}
