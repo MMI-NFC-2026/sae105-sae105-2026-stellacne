@@ -1306,6 +1306,32 @@ body.page-amap main > section h2 {
     line-height: 1.15;
 }
 
+body.page-amap .amap-contracts {
+    margin-top: var(--space-24);
+}
+
+body.page-amap .amap-contracts__scroll {
+    overflow-x: auto;
+}
+
+body.page-amap .amap-contracts table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+body.page-amap .amap-contracts th,
+body.page-amap .amap-contracts td {
+    padding: var(--space-12);
+    border-bottom: 1px solid var(--color-line);
+}
+
+body.page-amap .amap-contracts th {
+    background: var(--color-surface);
+    color: var(--color-ink);
+}
+
 body.page-amap main > section[aria-labelledby="titre-histoire"] p {
     font-size: 12px;
     line-height: 1.45;
@@ -1669,6 +1695,10 @@ body > footer > p:last-child {
     body {
         font-size: 18px;
     }
+
+    body.page-amap .amap-contracts h2 {
+        white-space: nowrap;
+}
 
     body > header {
         padding: 0 var(--space-24);
