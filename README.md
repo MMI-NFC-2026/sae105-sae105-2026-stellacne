@@ -12,7 +12,7 @@
 
 - **Nom** : Stella CRENE
 - **Groupe** : Gr A2
-- **URL du site** :
+- **URL du site** : À compléter après activation de GitHub Pages
 - **URL Figma** : https://www.figma.com/design/YVIKqPJ511YMkb4SFKZy4y
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
