@@ -1067,6 +1067,111 @@ main > section[aria-labelledby="titre-autre-producteur"] > a {
     background: var(--color-card);
 }
 
+.photo-lightbox__trigger {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+.photo-lightbox {
+    position: relative;
+    width: min(94vw, 1120px);
+    max-width: none;
+    max-height: 92dvh;
+    margin: auto;
+    padding: 3.5rem 5rem 1.5rem;
+    overflow: visible;
+    border: 1px solid var(--color-line);
+    background: var(--color-paper);
+    color: var(--color-ink);
+}
+
+.photo-lightbox::backdrop {
+    background: rgb(28 27 25 / 88%);
+}
+
+.photo-lightbox figure {
+    margin: 0;
+}
+
+.photo-lightbox figure img {
+    width: 100%;
+    max-height: calc(92dvh - 150px);
+    object-fit: contain;
+}
+
+.photo-lightbox figcaption {
+    margin-top: 0.75rem;
+    text-align: center;
+}
+
+.photo-lightbox button {
+    display: grid;
+    width: 3rem;
+    height: 3rem;
+    place-items: center;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-pill);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    cursor: pointer;
+    font: inherit;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.photo-lightbox button:hover {
+    background: var(--color-detail);
+}
+
+.photo-lightbox__close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+}
+
+.photo-lightbox__previous,
+.photo-lightbox__next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.photo-lightbox__previous {
+    left: 0.75rem;
+}
+
+.photo-lightbox__next {
+    right: 0.75rem;
+}
+
+@media (max-width: 600px) {
+    .photo-lightbox {
+        width: calc(100vw - 1rem);
+        padding: 3.5rem 2.75rem 1rem;
+    }
+
+    .photo-lightbox figure img {
+        max-height: calc(92dvh - 120px);
+    }
+
+    .photo-lightbox button {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    .photo-lightbox__previous {
+        left: 0.25rem;
+    }
+
+    .photo-lightbox__next {
+        right: 0.25rem;
+    }
+}
+
 main > section[aria-labelledby="titre-histoire"] {
     max-width: 72ch;
 }
